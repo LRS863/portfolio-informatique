@@ -10,6 +10,6 @@ Bienvenue dans mes travaux pratiques HTML No Code.
 
 -Formulaire de contact accessible
 
-- Refonte responsive d'un site existant
+-Refonte responsive d'un site existant
 
-- Comparatif Code vs No-Code pour un cahier des charges client
+-Comparatif Code vs No-Code pour un cahier des charges client
